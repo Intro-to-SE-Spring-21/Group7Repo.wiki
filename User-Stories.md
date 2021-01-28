@@ -1,7 +1,7 @@
 **User Story 1: Post a tweet**
-*As a user, I want to be able to post a tweet.
-*[Core Feature]
-*Priority: High
+As a user, I want to be able to post a tweet.
+[Core Feature]
+Priority: High
 
 Subtasks:
 * User needs to be able to log in.
