@@ -1,6 +1,6 @@
 # **User Story 1: Post a tweet**
 
-As a user, I want to be able to post a tweet.
+## As a user, I want to be able to post a tweet.
 [Core Feature]
 Priority: High
 
@@ -12,7 +12,7 @@ Subtasks:
 
 # **User Story 2: Like a tweet**
 
-As a user, I want to be able to like a tweet.
+## As a user, I want to be able to like a tweet.
 [Core Feature]
 Priority: High
 
@@ -23,7 +23,7 @@ Subtasks:
 
 # **User Story 2: Like a tweet**
 
-As a user, I want to be able to like a tweet.
+## As a user, I want to be able to like a tweet.
 [Core Feature]
 Priority: High
 
@@ -35,7 +35,7 @@ Subtasks:
 
 # **User Story 3: Follow a user**
 
-As a user, I want to be able to follow another user.
+## As a user, I want to be able to follow another user.
 [Core Feature]
 Priority: High
 
@@ -47,7 +47,7 @@ Subtasks:
 
 # **User Story 4: Retweet **
 
-As a user, I want to be able to retweet a tweet.
+## As a user, I want to be able to retweet a tweet.
 [Core Feature]
 Priority: Medium
 
@@ -58,7 +58,7 @@ Subtasks:
 
 # **User Story 5: Block a user**
 
-As a user, I want to be able to block another user.
+## As a user, I want to be able to block another user.
 [Core Feature]
 Priority: Medium
 
@@ -70,7 +70,7 @@ Subtasks:
 
 # **User Story 6: Dark mode**
 
-As a user, I want to be able to use dark mode(not be flashbanged). 
+## As a user, I want to be able to use dark mode(not be flashbanged). 
 [Core Feature]
 Priority: Low
 
