@@ -1,4 +1,5 @@
-**User Story 1: Post a tweet**
+# **User Story 1: Post a tweet**
+
 As a user, I want to be able to post a tweet.
 [Core Feature]
 Priority: High
@@ -9,7 +10,8 @@ Subtasks:
 * The user's followers should be able to see the tweet.
 
 
-**User Story 2: Like a tweet**
+# **User Story 2: Like a tweet**
+
 As a user, I want to be able to like a tweet.
 [Core Feature]
 Priority: High
@@ -19,7 +21,8 @@ Subtasks:
 * There needs to be a counter for the likes.
 * The person who posted the tweet should be able to see it.
 
-**User Story 2: Like a tweet**
+# **User Story 2: Like a tweet**
+
 As a user, I want to be able to like a tweet.
 [Core Feature]
 Priority: High
@@ -30,7 +33,8 @@ Subtasks:
 * The person who posted the tweet should be able to see it.
 
 
-**User Story 3: Follow a user**
+# **User Story 3: Follow a user**
+
 As a user, I want to be able to follow another user.
 [Core Feature]
 Priority: High
@@ -41,7 +45,8 @@ Subtasks:
 * The person who is being followed should be able to see it.
 
 
-**User Story 4: Retweet **
+# **User Story 4: Retweet **
+
 As a user, I want to be able to retweet a tweet.
 [Core Feature]
 Priority: Medium
@@ -51,7 +56,8 @@ Subtasks:
 * There needs to be a counter for the retweets.
 * The tweet should show up for the followers of the user who retweeted it.
 
-**User Story 5: Block a user**
+# **User Story 5: Block a user**
+
 As a user, I want to be able to block another user.
 [Core Feature]
 Priority: Medium
@@ -62,7 +68,8 @@ Subtasks:
 * The blocked user should not be able to see anything the person who blocked them is posting.
 
 
-**User Story 6: Dark mode**
+# **User Story 6: Dark mode**
+
 As a user, I want to be able to use dark mode(not be flashbanged). 
 [Core Feature]
 Priority: Low
