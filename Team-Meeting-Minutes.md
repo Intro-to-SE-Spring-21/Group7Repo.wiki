@@ -1,5 +1,7 @@
-# **Feb 3rd**
-## Meeting time: 1:00pm
+# Team Meetings
+
+## **Feb 3rd **
+### Meeting time: 1:00pm
 * Received feedback from customer previous to meeting
 * Made additions to project description
 * Added contact information for group members
