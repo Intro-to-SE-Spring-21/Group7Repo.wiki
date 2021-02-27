@@ -7,6 +7,7 @@ Priority: High
 Subtasks:
 * User needs to be able to log in with an email and password.
 * Email and password information should be secured.
+* Allow users to register an account if they do not have one already.
 
 
 # **User Story 2: Post a tweet**
