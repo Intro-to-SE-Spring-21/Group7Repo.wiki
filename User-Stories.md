@@ -45,7 +45,7 @@ Subtasks:
 * The person who is being followed should be able to see it.
 
 
-# **User Story 5: Retweet **
+# **User Story 5: Retweet**
 
 ## As a user, I want to be able to retweet a tweet.
 [Core Feature]
