@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/Class%20Diagrams.jpg)
