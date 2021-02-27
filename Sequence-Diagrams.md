@@ -1,3 +1,3 @@
 # Sequence Diagrams
 
-![GitHub](/Design Documents/like.png)
+![GitHub](/"Design Documents"/like.png)
