@@ -16,9 +16,9 @@
 
 # **Feb 26th**
 ## Meeting time: 11:30
-* Discussed our to do list for sprint 2
-* Broke down tasks for each person
-** Rakeen-Start coding features
+- Discussed our to do list for sprint 2
+- Broke down tasks for each person
+    - Rakeen-Start coding features
 ** Justin-Class diagrams
 ** Daniel-Sequence diagrams
 ** David-Sequence diagrams
