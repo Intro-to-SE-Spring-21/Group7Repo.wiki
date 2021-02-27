@@ -26,5 +26,6 @@
 
 # **Feb 27th**
 ## Meeting time: 3:00pm
-- Discussed our tasks while working on them, **persistent meeting**
+- Discussed our tasks while working on them, ***persistent meeting***
+- Discussed plan to upload to github
 
