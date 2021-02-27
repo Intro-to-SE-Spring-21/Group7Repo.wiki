@@ -5,4 +5,4 @@
 <img src="https://imgur.com/HUbzaDP"/>
 <img src="https://imgur.com/x9jxa1b"/>
 <img src="https://imgur.com/MTj2GzM"/>
-![GitHub]("Design Documents"/like.png)
+![GitHub](Design Documents/like.png)
