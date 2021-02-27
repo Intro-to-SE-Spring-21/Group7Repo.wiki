@@ -1,3 +1,9 @@
 # Sequence Diagrams
-![GitHub Logo](/Design Documents/Like.png)
-![Alt Text](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/Like.png)
+
+![Like](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/Like.png)
+
+![Follow](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/Follow.png)
+
+![Login](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/Login.png)
+
+![Tweet](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/Tweet.png)
