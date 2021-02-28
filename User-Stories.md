@@ -71,7 +71,7 @@ Subtasks:
 
 # **User Story 7: Dark mode**
 
-## As a user, I want to be able to use dark mode(not be flashbanged). 
+## As a user, I want to be able to use dark mode. 
 [Core Feature]
 Priority: Low
 
