@@ -5,7 +5,7 @@
 Priority: High
 
 Subtasks:
-* User needs to be able to log in with an email and password.
+* User needs to be able to log in with a username and password.
 * Email and password information should be secured.
 * Allow users to register an account if they do not have one already.
 
