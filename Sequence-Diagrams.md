@@ -12,4 +12,4 @@
 
 ![Block](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/block.png)
 
-![Dark Mode](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/dark mode.png)
+![Dark Mode](https://github.com/Intro-to-SE-Spring-21/Group7Repo/blob/main/Design%20Documents/darkmode.png)
