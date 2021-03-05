@@ -29,3 +29,9 @@
 - Discussed our tasks while working on them, ***persistent meeting***
 - Discussed plan to upload to github
 
+# **March 5th**
+## Meeting time: 11:30am
+- Discussed requirements of sprint 3
+- Went over the general goals of sprint 3 and what we are missing
+- Worked on general assignments of tasks and briefly discussed when our next meeting would be
+
