@@ -35,3 +35,8 @@
 - Went over the general goals of sprint 3 and what we are missing
 - Worked on general assignments of tasks and briefly discussed when our next meeting would be
 
+# **March 12th**
+## Meeting time: 11:30am
+- Code review
+- Went over fulfilled requirements and outstanding ones
+- Project demonstration
