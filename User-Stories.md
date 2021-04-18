@@ -3,6 +3,7 @@
 ## As a user, I want to be able to log in to the website.
 [Core Feature]
 Priority: High
+Story points: 3
 
 Subtasks:
 * User needs to be able to log in with a username and password.
@@ -15,6 +16,7 @@ Subtasks:
 ## As a user, I want to be able to post a tweet.
 [Core Feature]
 Priority: High
+Story points: 3
 
 Subtasks:
 * User needs to be able to log in.
@@ -27,6 +29,7 @@ Subtasks:
 ## As a user, I want to be able to like a tweet.
 [Core Feature]
 Priority: High
+Story points: 3
 
 Subtasks:
 * User needs to be able to hit a button and like a tweet.
@@ -39,6 +42,7 @@ Subtasks:
 ## As a user, I want to be able to follow another user.
 [Core Feature]
 Priority: High
+Story points: 3
 
 Subtasks:
 * User needs to be able to hit a button and follow another user.
@@ -51,6 +55,7 @@ Subtasks:
 ## As a user, I want to be able to retweet a tweet.
 [Core Feature]
 Priority: Medium
+Story points: 3
 
 Subtasks:
 * User needs to be able to hit a button and retweet a tweet.
@@ -62,6 +67,7 @@ Subtasks:
 ## As a user, I want to be able to block another user.
 [Core Feature]
 Priority: Medium
+Story points: 3
 
 Subtasks:
 * User needs to be able to hit a button and block a user.
@@ -74,6 +80,7 @@ Subtasks:
 ## As a user, I want to be able to use dark mode. 
 [Core Feature]
 Priority: Low
+Story points: 1
 
 Subtasks:
 * User needs to be able to hit a button use dark mode.
